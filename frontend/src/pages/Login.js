@@ -27,7 +27,7 @@ export default function Login() {
             <path d="M8 14c0-3.314 2.686-6 6-6s6 2.686 6 6-2.686 6-6 6-6-2.686-6-6z" fill="rgba(255,255,255,0.3)"/>
             <circle cx="14" cy="14" r="3" fill="#fff"/>
           </svg>
-          <span>Pulse</span>
+          <span>SocialSphere</span>
         </div>
         <h1>Welcome back</h1>
         <p className="auth-sub">Log in to your account to continue</p>

@@ -27,9 +27,9 @@ export default function Register() {
             <path d="M8 14c0-3.314 2.686-6 6-6s6 2.686 6 6-2.686 6-6 6-6-2.686-6-6z" fill="rgba(255,255,255,0.3)"/>
             <circle cx="14" cy="14" r="3" fill="#fff"/>
           </svg>
-          <span>Pulse</span>
+          <span>SocialSphere</span>
         </div>
-        <h1>Join Pulse</h1>
+        <h1>Join SocialSphere</h1>
         <p className="auth-sub">Create an account and start sharing</p>
 
         <form onSubmit={handleSubmit} className="auth-form">
