@@ -1,0 +1,39 @@
+.home {
+  min-height: calc(100vh - 62px);
+  padding: 28px 20px;
+}
+
+.feed {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.feed-state {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.skeleton-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  height: 400px;
+  animation: pulse 1.4s ease infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.feed-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.feed-empty p { font-size: 1rem; }
