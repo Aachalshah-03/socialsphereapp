@@ -10,7 +10,7 @@ export default function Navbar() {
   const [showProfile, setShowProfile] = useState(false);
 
   const avatar = user?.profilePic
-    ? `http://localhost:5000${user.profilePic}`
+    ? `${process.env.REACT_APP_API_URL}${user.profilePic}`
     : null;
 
   return (

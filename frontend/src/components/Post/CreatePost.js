@@ -43,7 +43,7 @@ export default function CreatePost() {
     }
   };
 
-  const avatar = user?.profilePic ? `http://localhost:5000${user.profilePic}` : null;
+  const avatar = user?.profilePic ? `${process.env.REACT_APP_API_URL}${user.profilePic}` : null;
 
   return (
     <div className="create-post">

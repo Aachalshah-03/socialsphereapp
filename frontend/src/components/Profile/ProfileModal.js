@@ -46,10 +46,10 @@ export default function ProfileModal({ onClose }) {
   };
 
   const avatarSrc = preview
-    ? preview
-    : user?.profilePic
-      ? `http://localhost:5000${user.profilePic}?t=${Date.now()}`
-      : null;
+  ? preview
+  : user?.profilePic
+    ? `${process.env.REACT_APP_API_URL}${user.profilePic}?t=${Date.now()}`
+    : null;
 
   return (
     <div className="modal-overlay" onClick={e => e.target === e.currentTarget && onClose()}>

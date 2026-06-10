@@ -4,7 +4,7 @@ import { toggleLike, deletePost, addComment, deleteComment } from '../../redux/s
 import './PostCard.css';
 
 function Avatar({ user, size = 36 }) {
-  const src = user?.profilePic ? `http://localhost:5000${user.profilePic}` : null;
+  const src = user?.profilePic ? `${process.env.REACT_APP_API_URL}${user.profilePic}` : null;
   return src ? (
     <img src={src} alt={user?.username} className="avatar" width={size} height={size} />
   ) : (
@@ -61,7 +61,7 @@ export default function PostCard({ post }) {
         )}
       </div>
 
-      <img src={`http://localhost:5000${post.image}`} alt="post" className="post-image" />
+      <img src={`${process.env.REACT_APP_API_URL}${post.image}`} alt="post" className="post-image" />
 
       <div className="post-actions">
         <button className={`action-btn like-btn ${isLiked ? 'liked' : ''}`} onClick={handleLike}>
